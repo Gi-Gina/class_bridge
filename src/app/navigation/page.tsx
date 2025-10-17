@@ -25,34 +25,34 @@ export default function Navigation() {
     <div>
       <nav className="w-screen sticky">
         <Navbar isBordered>
-          <NavbarBrand className="w-1/3 justify-start">
+          <NavbarBrand className="w-1/3 flex justify-center">
             <AcmeLogo />
             <p className="font-bold text-inherit">ClassBridge</p>
           </NavbarBrand> 
-          <NavbarContent className="hidden sm:flex gap-4 w-3/5" justify="center">
-            <NavbarItem className="w-1/3">
+          <NavbarContent className="w-1/3" justify="center">
+            <NavbarItem className="w-1/3 flex justify-center">
               <Link color="foreground" href="#">
                Home
               </Link>
             </NavbarItem>
-            <NavbarItem className="w-1/3">
-              <Link aria-current="page" href="#">
-              Services
+            <NavbarItem className="w-1/3 flex justify-center">
+              <Link color="foreground" href="#">
+                Services
               </Link>
             </NavbarItem>
-            <NavbarItem className="w-1/3">
+            <NavbarItem className="w-1/3 flex justify-center">
               <Link color="foreground" href="#">
                 About us
               </Link>
             </NavbarItem>
           </NavbarContent>
-          <NavbarContent className="w-1/3" justify="end">
-            <NavbarItem>
+          <NavbarContent className="w-1/3">
+            <NavbarItem className="w-2/5 flex justify-end">
               <Button>
                 Login
               </Button>
             </NavbarItem>
-            <NavbarItem>
+            <NavbarItem className="w-3/5 flex justify-start">
               <Button>
                 Sign Up
               </Button>
