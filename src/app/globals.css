@@ -1,8 +1,12 @@
 @import "tailwindcss";
 
 :root {
-  --background: #000000;
+  --background: #f9f9f9;
   --foreground: #171717;
+  --classbridge-blue: #0056b3;
+  --classbridge-primary: #007bff;
+  --classbridge-green: #28a745;
+
 }
 
 @theme inline {
