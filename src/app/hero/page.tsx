@@ -12,7 +12,7 @@ bg-gradient-to-br from-white via-blue-50 to-indigo-100
 shadow-[0_20px_60px_rgba(59,130,246,0.3)] 
 hover:shadow-[0_30px_80px_rgba(37,99,235,0.4)] 
 transition-all duration-700 ease-in-out 
-hover:-translate-y-1">
+hover:-translate-y-2">
 
   {/* Radiant glow overlay */}
   <div className="absolute inset-0 bg-gradient-to-tr from-blue-500/20 via-pink-300/10 to-indigo-400/20 
@@ -62,14 +62,14 @@ hover:-translate-y-1">
     <div className="absolute inset-0 bg-gradient-to-tr from-cyan-500/10 via-transparent to-purple-500/10 blur-3xl opacity-50 pointer-events-none" />
 
     {/* 2. IMAGE SECTION (Now with a single image) */}
-    <div className="relative w-full md:w-3/5 flex items-center justify-center **p-4** z-10">
+    <div className="relative w-full md:w-3/5 flex items-center justify-center **p-2** z-10">
         
         {/* Single image container - ensures it fills the space */}
         <div className="w-full h-full flex items-center justify-center group [perspective:1200px]">
     <img
         src={imgSrc1}
         alt="Main Album Cover"
-        className="w-full h-full p-4 rounded-lg 
+        className="w-full h-full p-2 rounded-2xl 
         transform transition-all duration-700 
         hover:scale-105 
         shadow-[0_10px_30px_rgba(0,0,0,0.7)] 
