@@ -3,7 +3,7 @@ import { GraduationCap, Mail, Phone, MapPin } from "lucide-react";
 
 export default function Footer ()  {
   return (
-    <footer className="bg-card border-t border-border bg-gradient-to-br from-gray-900 via-gray-800 to-black border border-gray-700 shadow-[0_20px_50px_rgba(8,_112,_184,_0.7)]">
+    <footer className="m-5 rounded-2xl bg-gradient-to-br from-gray-900 via-gray-800 to-black border border-gray-700 shadow-[0_20px_50px_rgba(8,_112,_184,_0.7)]">
       <div className="container mx-auto px-4 py-12">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
           <div>

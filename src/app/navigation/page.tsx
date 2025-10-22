@@ -5,18 +5,9 @@ import  Link  from "next/link";
 
 
 
-/*************  ✨ Windsurf Command ⭐  *************/
-/**
- * A navigation component that displays a menu on desktop and a mobile menu
- * button on mobile devices. The mobile menu is toggleable and contains
- * links to the home page, courses, features, and about us pages.
- *
- * @example
- * <Navigation />
- *
- * @returns {JSX.Element} A navigation component containing a menu on desktop
-/*******  71ff583c-1783-4604-82fa-afd528cc5fb2  *******/
- */
+
+ // A navigation component that displays a menu on desktop and a mobile menu
+export default function Navigation() {
 
   const [mobileOpen, setMobileOpen] = useState(false);
 
@@ -24,16 +15,15 @@ import  Link  from "next/link";
 
   return (
 
-    <div>
+    <div className="pr-5 pl-5">
 
-      <footer className="bg-white p-4 justify-between w-full items-center mr-5 ml-5 mt-5 pl-10 pr-10 
-       shadow-[0_20px_50px_rgba(8,_112,_184,_0.7)] 
-  transition-all duration-700 hover:shadow-[0_25px_60px_rgba(8,_112,_184,_0.9)] hover:-translate-y-2
-  hover:border-cyan-400/40 flex flex-row bg-gradient-to-br from-blue-50 via-indigo-50 to-white m-5 rounded-2xl">
+      <div className="bg-white p-4 justify-between w-full items-center mt-5 pl-10 pr-10 
+       shadow-[0_-20px_50px_rgba(8,_112,_184,_0.7)] 
+       flex flex-row bg-gradient-to-br from-blue-50 via-indigo-50 to-white rounded-2xl">
+        
+        <div className="text-blue-700 text-2xl font-bold text-classbridge-blue cursor-pointer">
 
-        <div className="text-gray-600 text-2xl font-bold text-classbridge-blue cursor-pointer">
-
-          ClassBridge <span className="text-classbridge-primary">🎓</span>
+          <Link href="/">Class<span className="text-yellow-500">Bridge</span> <span >🎓</span></Link>
 
         </div>
 
@@ -41,13 +31,12 @@ import  Link  from "next/link";
 
         <nav className="hidden md:flex space-x-10">
 
-          <Link href="/" className="text-gray-600 hover:text-blue-700 font-bold transition duration-150">Courses</Link>
+          <Link href="/" className="text-gray-600 hover:text-blue-700 font-bold transition duration-150">Home</Link>
 
-          <Link href="/about" className="text-gray-600 hover:text-blue-700 font-bold transition duration-150">Courses</Link>
-
-          <Link href="/about" className="text-gray-600 hover:text-blue-700 font-bold transition duration-150">Features</Link>
-
+          <Link href="/howitwork" className="text-gray-600 hover:text-blue-700 font-bold transition duration-150"> Our Services </Link>
           <Link href="/about" className="text-gray-600 hover:text-blue-700 font-bold transition duration-150">About Us</Link>
+
+          <Link href="/footer" className="text-gray-600 hover:text-blue-700 font-bold transition duration-150">Contacts</Link>
 
         </nav>
 

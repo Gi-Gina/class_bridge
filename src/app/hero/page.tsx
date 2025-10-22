@@ -1,17 +1,18 @@
+import Link from "next/dist/client/link";
 import heroimage1 from "./0d6a26ee4768b43b36067f2098c7bdfa.jpg";
+
+
 
 export default function Hero() {
   const imgSrc1 = (heroimage1 && (heroimage1 as any).src) || heroimage1;
 
   return (
-    <div className="w-screen flex flex-col md:flex-row mr-5 ml-5">
-     <div className="relative md:w-1/2 w-auto pt-10 flex flex-col justify-center p-10 md:ml-5 md:mt-5 
+    <div className="w-auto flex flex-col md:flex-row m-0 rounded-2xl pr-5 pl-5">
+     <div className="relative md:w-1/2 w-auto pt-10 flex flex-col justify-center p-10 md:mt-5 
       rounded-2xl overflow-hidden 
       bg-gradient-to-br from-white via-blue-50 to-indigo-100 
       shadow-[0_20px_60px_rgba(59,130,246,0.3)] 
-      hover:shadow-[0_30px_80px_rgba(37,99,235,0.4)] 
-      transition-all duration-700 ease-in-out 
-      hover:-translate-y-2">
+      hover:shadow-[0_30px_80px_rgba(37,99,235,0.4)]">
 
  
   <div className="absolute inset-0 bg-gradient-to-tr from-blue-500/20 via-pink-300/10 to-indigo-400/20 
@@ -55,10 +56,12 @@ export default function Hero() {
 </div>
 
 
-  <div className="md:w-1/2 w-full flex flex-col md:flex-row items-start justify-between p-10 rounded-2xl 
+ <div className=" md:w-1/2 w-auto flex flex-col md:flex-row items-start justify-between p-10 rounded-2xl 
   bg-gradient-to-br from-gray-900 via-gray-800 to-black border border-gray-700 shadow-[0_20px_50px_rgba(8,_112,_184,_0.7)] 
-  transition-all duration-700 hover:shadow-[0_25px_60px_rgba(8,_112,_184,_0.9)] hover:-translate-y-2
-  hover:border-cyan-400/40 relative overflow-hidden md:mt-5">
+  hover:shadow-[0_25px_60px_rgba(8,_112,_184,_0.9)] 
+  hover:border-cyan-400/40 relative overflow-hidden md:mt-5"> 
+
+ 
     
     {/* 1. Glow effect background */}
     <div className="absolute inset-0 bg-gradient-to-tr from-cyan-500/10 via-transparent to-purple-500/10 blur-3xl opacity-50 pointer-events-none" />
@@ -96,9 +99,14 @@ export default function Hero() {
             <li><span className="font-semibold text-white">Release Year:</span> 2025</li>
         </ul>
         <div className="flex justify-center">
-        <button className="mt-6 px-4 py-2 bg-cyan-600 text-white rounded-full hover:bg-cyan-500 transition-colors">
-            Our Mission
+        <Link href="/howitwork">
+        <button className="mt-6 px-4 py-2 bg-cyan-600 text-white rounded-full hover:bg-cyan-500 transition-colors"
+        >
+         
+            How it Work
+          
         </button>
+        </Link>
         
     </div>
 </div>
