@@ -28,7 +28,13 @@ export default function AboutPage() {
 
           {/* Value Cards */}
           <div className="grid md:grid-cols-3 gap-8 mb-16">
-            <Card className="bg-white border border-gray-100 shadow-md hover:shadow-2xl transition-all duration-500 rounded-2xl">
+            <Card className="     rounded-2xl
+                bg-gradient-to-br from-white via-blue-50 to-indigo-50
+          shadow-[0_20px_60px_rgba(59,130,246,0.3)] 
+          hover:shadow-[0_30px_80px_rgba(37,99,235,0.4)] 
+          transition-all duration-700 ease-in-out 
+          hover:-translate-y-2 cursor-pointer">
+
               <CardBody className="pt-6 pb-8 text-center">
                 <div className="w-14 h-14 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
                   <Users className="w-7 h-7 text-[#1E3A8A]" />
@@ -40,7 +46,12 @@ export default function AboutPage() {
               </CardBody>
             </Card>
 
-            <Card className="bg-white border border-gray-100 shadow-md hover:shadow-2xl transition-all duration-500 rounded-2xl">
+            <Card className="     rounded-2xl
+                bg-gradient-to-br from-white via-blue-50 to-indigo-50
+          shadow-[0_20px_60px_rgba(59,130,246,0.3)] 
+          hover:shadow-[0_30px_80px_rgba(37,99,235,0.4)] 
+          transition-all duration-700 ease-in-out 
+          hover:-translate-y-2 cursor-pointer">
               <CardBody className="pt-6 pb-8 text-center">
                 <div className="w-14 h-14 bg-yellow-100 rounded-full flex items-center justify-center mx-auto mb-4">
                   <Target className="w-7 h-7 text-yellow-500" />
@@ -52,8 +63,13 @@ export default function AboutPage() {
               </CardBody>
             </Card>
 
-            <Card className="bg-white border border-gray-100 shadow-md hover:shadow-2xl transition-all duration-500 rounded-2xl">
-              <CardBody className="pt-6 pb-8 text-center">
+          <Card className="     rounded-2xl
+                bg-gradient-to-br from-white via-blue-50 to-indigo-50
+          shadow-[0_20px_60px_rgba(59,130,246,0.3)] 
+          hover:shadow-[0_30px_80px_rgba(37,99,235,0.4)] 
+          transition-all duration-700 ease-in-out 
+          hover:-translate-y-2 cursor-pointer">
+                          <CardBody className="pt-6 pb-8 text-center">
                 <div className="w-14 h-14 bg-pink-100 rounded-full flex items-center justify-center mx-auto mb-4">
                   <Heart className="w-7 h-7 text-pink-500" />
                 </div>
