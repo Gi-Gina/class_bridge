@@ -9,6 +9,9 @@ interface SchoolProfile {
   location?: string;
   description?: string;
   website?: string;
+  facebook?: string;
+  instagram?: string;
+  tiktok?: string;
   logo?: File | null;
 }
 
@@ -20,6 +23,9 @@ export default function Profile() {
     location: "",
     description: "",
     website: "",
+    facebook: "",
+    instagram: "",
+    tiktok: "",
     logo: null,
   });
 
@@ -70,7 +76,7 @@ export default function Profile() {
               name="schoolName"
               value={profile.schoolName}
               onChange={handleChange}
-              className="w-full border border-gray-300 rounded-md p-2 focus:ring-2 focus:ring-blue-400 focus:outline-none"
+              className="w-full border border-gray-300 rounded-md p-2 focus:ring-2 focus:ring-blue-400 focus:outline-none text-gray-800"
             />
           </div>
 
@@ -81,7 +87,7 @@ export default function Profile() {
               name="email"
               value={profile.email}
               onChange={handleChange}
-              className="w-full border border-gray-300 rounded-md p-2 focus:ring-2 focus:ring-blue-400 focus:outline-none"
+              className="w-full border border-gray-300 rounded-md p-2 focus:ring-2 focus:ring-blue-400 focus:outline-none text-gray-800"
             />
           </div>
 
@@ -92,7 +98,7 @@ export default function Profile() {
               name="phone"
               value={profile.phone}
               onChange={handleChange}
-              className="w-full border border-gray-300 rounded-md p-2 focus:ring-2 focus:ring-blue-400 focus:outline-none"
+              className="w-full border border-gray-300 rounded-md p-2 focus:ring-2 focus:ring-blue-400 focus:outline-none  text-gray-800"
             />
           </div>
 
@@ -103,7 +109,7 @@ export default function Profile() {
               name="location"
               value={profile.location}
               onChange={handleChange}
-              className="w-full border border-gray-300 rounded-md p-2 focus:ring-2 focus:ring-blue-400 focus:outline-none"
+              className="w-full border border-gray-300 rounded-md p-2 focus:ring-2 focus:ring-blue-400 focus:outline-none  text-gray-800"
             />
           </div>
 
@@ -113,7 +119,7 @@ export default function Profile() {
               name="description"
               value={profile.description}
               onChange={handleChange}
-              className="w-full border border-gray-300 rounded-md p-2 focus:ring-2 focus:ring-blue-400 focus:outline-none"
+              className="w-full border border-gray-300 rounded-md p-2 focus:ring-2 focus:ring-blue-400 focus:outline-none  text-gray-800"
             />
           </div>
 
@@ -124,43 +130,43 @@ export default function Profile() {
               name="website"
               value={profile.website}
               onChange={handleChange}
-              className="w-full border border-gray-300 rounded-md p-2 focus:ring-2 focus:ring-blue-400 focus:outline-none"
+              className="w-full border border-gray-300 rounded-md p-2 focus:ring-2 focus:ring-blue-400 focus:outline-none  text-gray-800"
             />
           </div>
             <div>
             <label className="block text-gray-800 mb-1 text-sm">Facebook</label>
             <input
               type="text"
-              name="website"
-              value={profile.website}
+              name="facebook"
+              value={profile.facebook}
               onChange={handleChange}
-              className="w-full border border-gray-300 rounded-md p-2 focus:ring-2 focus:ring-blue-400 focus:outline-none"
+              className="w-full border border-gray-300 rounded-md p-2 focus:ring-2 focus:ring-blue-400 focus:outline-none  text-gray-800"
             />
           </div>
           <div>
             <label className="block text-gray-800 mb-1 text-sm">Instagram</label>
             <input
               type="text"
-              name="website"
-              value={profile.website}
+              name="instagram"
+              value={profile.instagram}
               onChange={handleChange}
-              className="w-full border border-gray-300 rounded-md p-2 focus:ring-2 focus:ring-blue-400 focus:outline-none"
+              className="w-full border border-gray-300 rounded-md p-2 focus:ring-2 focus:ring-blue-400 focus:outline-none  text-gray-800"
             />
           </div>
           <div>
             <label className="block text-gray-800 mb-1 text-sm">TikTok</label>
             <input
               type="text"
-              name="website"
-              value={profile.website}
+              name="tiktok"
+              value={profile.tiktok}
               onChange={handleChange}
-              className="w-full border border-gray-300 rounded-md p-2 focus:ring-2 focus:ring-blue-400 focus:outline-none"
+              className="w-full border border-gray-300 rounded-md p-2 focus:ring-2 focus:ring-blue-400 focus:outline-none  text-gray-800"
             />
           </div>
           <div>
             <button
                 type="submit"
-                className="w-full bg-blue-600 hover:bg-blue-800 text-white font-semibold py-2 rounded-md transition-all"
+                className="w-full bg-blue-600 hover:bg-blue-800 text-white font-semibold py-2 rounded-md transition-all "
             >
                 Update Profile
             </button>
